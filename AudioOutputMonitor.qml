@@ -3,6 +3,7 @@ import Quickshell.Io
 import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -319,7 +320,7 @@ PluginComponent {
         Row {
             spacing: Theme.spacingXS
 
-            DankIcon {
+            DIcon {
                 name: root.activeCount > 0 ? "graphic_eq" : "volume_up"
                 color: root.activeCount > 0 ? Theme.primary : Theme.surfaceVariantText
                 size: root.iconSize
@@ -339,7 +340,7 @@ PluginComponent {
         Column {
             spacing: Theme.spacingXS
 
-            DankIcon {
+            DIcon {
                 name: root.activeCount > 0 ? "graphic_eq" : "volume_up"
                 color: root.activeCount > 0 ? Theme.primary : Theme.surfaceVariantText
                 size: root.iconSize
@@ -382,7 +383,7 @@ PluginComponent {
                     radius: 16
                     color: refreshArea.containsMouse ? Theme.surfaceContainerHighest : Theme.surfaceContainerHigh
 
-                    DankIcon {
+                    DIcon {
                         anchors.centerIn: parent
                         name: "refresh"
                         size: Theme.iconSize - 4
@@ -405,7 +406,7 @@ PluginComponent {
                     radius: 16
                     color: clearArea.containsMouse ? Theme.errorHover : Theme.surfaceContainerHigh
 
-                    DankIcon {
+                    DIcon {
                         anchors.centerIn: parent
                         name: "delete_sweep"
                         size: Theme.iconSize - 4
